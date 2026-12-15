@@ -47,6 +47,8 @@ m4_include([common_m4/api_deps.m4])
 After wiring the macros into `configure.ac`, regenerate the build system with
 `autoreconf -fi` or the project's normal bootstrap step.
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and validation guidance.
+
 ## License
 
 This repository is distributed under the GNU General Public License version 2.

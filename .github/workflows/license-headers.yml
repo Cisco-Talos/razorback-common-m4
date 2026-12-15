@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Cisco Systems, Inc. and its affiliates.
+#
+# Distributed under the terms in the LICENSE file at the root of
+# this repository.
+
+name: License headers
+
+on:
+  pull_request:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check source headers
+        run: python3 scripts/check_license_headers.py
